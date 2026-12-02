@@ -29,7 +29,7 @@ Workflow `.github/workflows/deploy.yml` подготовлен для **GitHub P
 
 Push в любую ветку и pull request запускают сборку с проверкой ресурсов. Публикация выполняется только из основной ветки после успешной сборки. Для ручного запуска: **Actions → Build and deploy to GitHub Pages → Run workflow**, выбрать основную ветку. Ручной запуск из другой ветки выполнит только проверку сборки.
 
-Добавлять секреты не требуется: workflow использует автоматический `GITHUB_TOKEN`. Права публикации `pages: write` и `id-token: write` получает только задача деплоя; задача сборки имеет права чтения. Публикуется содержимое `dist/`, исходники и документация в артефакт сайта не попадают. Детали настройки: [документация GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+Добавлять секреты не требуется: workflow использует автоматический `GITHUB_TOKEN`. Права публикации `pages: write` и `id-token: write` получает только задача деплоя; задача сборки имеет права чтения. Публикуется содержимое `dist/`; workflow, скрипты сборки и README в артефакт сайта не попадают. Детали настройки: [документация GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
 Для Pages вида `https://owner.github.io/dubodar/` workflow получает базовый путь из настроек Pages и передаёт его сборке как `SITE_BASE_PATH`. Это сохраняет правильные ссылки страницы 404, в том числе для вложенных несуществующих адресов. Проверить такую сборку локально:
 
