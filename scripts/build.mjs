@@ -11,7 +11,7 @@ if (!/^(?:\/[A-Za-z0-9._~-]+)*$/.test(basePath)
   throw new Error('SITE_BASE_PATH должен быть пустым или путём вида /dubodar.');
 }
 const files = ['index.html', '404.html', 'css', 'js', 'img', 'fonts', 'icon.svg', 'site.webmanifest', 'robots.txt'];
-for (const path of ['js/products.js', 'js/app.js']) {
+for (const path of ['js/products.js', 'js/app.js', 'js/snow.js']) {
   new Script(await readFile(resolve(root, path), 'utf8'), { filename: path });
 }
 const html = await readFile(resolve(root, 'index.html'), 'utf8');

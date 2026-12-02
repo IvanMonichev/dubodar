@@ -239,7 +239,7 @@
 
   .header-inner {
     height: 80px;
-    gap: 12px;
+    gap: 8px;
   }
 
   .brand {
@@ -263,7 +263,7 @@
   }
 
   .header-actions {
-    gap: 7px;
+    gap: 4px;
   }
 
   .header-actions .icon-button {
@@ -295,6 +295,10 @@
 }
 
 @media(max-width:359px) {
+  .header-inner {
+    gap: 6px;
+  }
+
   .brand-type {
     font-size: 23px;
   }

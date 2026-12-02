@@ -1,0 +1,98 @@
+/* Новогодний снег и его переключатель в шапке. */
+
+.snow-toggle {
+  position: relative;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  color: var(--muted);
+}
+
+.snow-toggle[aria-pressed="true"] {
+  color: var(--green);
+  background: #e3e9e0;
+}
+
+.snow-toggle[aria-pressed="false"]::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+  box-shadow: 0 1px 0 var(--paper);
+  transform: rotate(-45deg);
+}
+
+.snow-toggle:disabled {
+  opacity: .5;
+}
+
+.snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  contain: strict;
+}
+
+.snowflake {
+  position: absolute;
+  top: -24px;
+  left: var(--snow-left);
+  width: var(--snow-size);
+  height: var(--snow-size);
+  opacity: var(--snow-opacity);
+  border: 1px solid #aebfbd70;
+  border-radius: 50%;
+  background: #fffdf5;
+  box-shadow: 0 0 3px #71867c20;
+  animation: snow-fall var(--snow-duration) var(--snow-delay) linear infinite;
+}
+
+.snowflake--crystal {
+  color: #a4b8b2;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.snowflake--crystal .icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  stroke-width: 1.2;
+}
+
+.snowfall.is-paused .snowflake {
+  animation-play-state: paused;
+}
+
+@keyframes snow-fall {
+  from {
+    transform: translate3d(0, -24px, 0) rotate(0deg);
+  }
+
+  to {
+    transform: translate3d(var(--snow-drift), calc(100dvh + 48px), 0) rotate(var(--snow-rotation));
+  }
+}
+
+@media(max-width:639px) {
+  .header-actions .snow-toggle {
+    width: 36px;
+    padding: 7px;
+  }
+
+  .snow-toggle .icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .snowfall {
+    display: none;
+  }
+}

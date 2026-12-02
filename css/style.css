@@ -8,6 +8,7 @@
 @import "./base/global.css";
 @import "./components/common.css";
 @import "./components/header.css";
+@import "./components/snow.css";
 @import "./components/product-card.css";
 @import "./sections/hero.css";
 @import "./sections/catalog.css";

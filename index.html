@@ -18,9 +18,12 @@
     </script>
     <script src="js/app.js" defer>
     </script>
+    <script src="js/snow.js" defer>
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <div class="snowfall" id="snowfall" aria-hidden="true" hidden></div>
     <svg class="svg-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <symbol id="i-bag" viewBox="0 0 24 24">
         <path d="M5 7.5h14l1 13H4l1-13Z"/>
@@ -47,6 +50,9 @@
       <symbol id="i-sun" viewBox="0 0 24 24">
         <circle cx="12" cy="12" r="4"/>
         <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>
+      </symbol>
+      <symbol id="i-snowflake" viewBox="0 0 24 24">
+        <path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3M9 20l3-3 3 3M3.57 10.6l4.1-1.1-1.1-4.1M17.43 18.6l-1.1-4.1 4.1-1.1M3.57 13.4l4.1 1.1-1.1 4.1M17.43 5.4l-1.1 4.1 4.1 1.1"/>
       </symbol>
       <symbol id="i-spark" viewBox="0 0 24 24">
         <path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2Z"/>
@@ -90,6 +96,11 @@
           <a href="#how-to-order">Как заказать</a>
         </nav>
         <div class="header-actions">
+          <button class="icon-button snow-toggle" type="button" aria-label="Включить снег" aria-pressed="false" aria-controls="snowfall" title="Включить снег" hidden>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-snowflake"/>
+            </svg>
+          </button>
           <button class="icon-button favorites-toggle" type="button" aria-label="Избранные изделия" title="Избранное">
             <svg class="icon" aria-hidden="true">
               <use href="#i-heart"/>
