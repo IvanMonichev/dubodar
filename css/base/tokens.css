@@ -1,0 +1,16 @@
+/* Палитра и семейства шрифтов.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+:root {
+  --paper: #f6f2e8;
+  --paper-dark: #eeeadf;
+  --green: #263d31;
+  --red: #a64630;
+  --ink: #2c382d;
+  --muted: #6b7163;
+  --line: #dcdccf;
+  --white: #fffdf7;
+  --serif: 'Workshop Serif',Georgia,serif;
+  --sans: 'Workshop Sans',Arial,sans-serif;
+}

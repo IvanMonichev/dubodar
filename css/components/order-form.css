@@ -1,0 +1,174 @@
+/* Форма заказа, поля, подтверждение и успешное состояние.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.order-dialog {
+  width: min(680px,calc(100% - 32px));
+  padding: 43px;
+}
+
+.order-dialog .eyebrow {
+  color: var(--red);
+  font-size: 11px;
+}
+
+.order-dialog h2 {
+  font-size: 45px;
+  margin-top: 13px;
+  letter-spacing: -1.2px;
+}
+
+.order-dialog #order-intro {
+  font-size: 14px;
+  margin-top: 13px;
+}
+
+#order-form {
+  margin-top: 24px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+#order-form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#order-form input:not([type=checkbox]), #order-form textarea {
+  display: block;
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #c7cbbd;
+  border-radius: 2px;
+  background: #fbf9f2;
+  color: var(--ink);
+  font-size: 16px;
+  margin: 7px 0 17px;
+  resize: vertical;
+}
+
+#order-form input::placeholder, #order-form textarea::placeholder {
+  color: #6b7163;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+#order-form .consent-label {
+  display: flex;
+  align-items: start;
+  gap: 9px;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 400;
+  margin-bottom: 19px;
+}
+
+.consent-label input {
+  accent-color: var(--green);
+  flex-shrink: 0;
+  margin: 4px 0 0;
+  width: 16px;
+  height: 16px;
+}
+
+#order-form>.button {
+  width: 100%;
+}
+
+.form-note {
+  font-size: 12px;
+  margin-top: 13px;
+  line-height: 1.8;
+}
+
+.order-summary {
+  background: #eaeade;
+  padding: 15px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.order-summary p {
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+.order-success {
+  text-align: center;
+  padding: 12px 0;
+}
+
+.success-icon {
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 1px solid #abb59b;
+  color: var(--green);
+  margin: 0 auto 25px;
+}
+
+.success-icon .icon {
+  width: 35px;
+  height: 35px;
+}
+
+.order-success>p {
+  font-size: 14px;
+  max-width: 440px;
+  margin: 18px auto 25px;
+}
+
+.order-success>.button {
+  display: flex;
+  margin: 0 auto 15px;
+}
+
+.order-success>.text-link {
+  font-size: 14px;
+}
+
+@media(max-width:639px) {
+  .order-dialog {
+    padding: 36px 22px 25px;
+    max-height: calc(100dvh - 24px);
+  }
+
+  .order-dialog h2 {
+    font-size: 37px;
+    margin-top: 12px;
+  }
+
+  .order-dialog .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.4px;
+    padding-right: 10px;
+  }
+
+  .order-dialog #order-intro {
+    font-size: 14px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .order-success {
+    padding-top: 15px;
+  }
+
+  .order-success h2 {
+    font-size: 37px;
+  }
+}
+
+.form-note {
+  font-size: 12px;
+}

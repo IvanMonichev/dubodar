@@ -1,0 +1,125 @@
+/* Раскрывающиеся ответы.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.faq-section {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 80px;
+}
+
+.faq-section .eyebrow {
+  font-size: 11px;
+  color: var(--red);
+  margin-bottom: 15px;
+}
+
+.faq-section h2 {
+  font-size: 48px;
+}
+
+.faq-flower {
+  width: 59px;
+  height: 59px;
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 1;
+  margin-top: 32px;
+  opacity: .65;
+}
+
+.faq-list details {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-list details:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.faq-list summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 23px 0;
+  font-size: 15px;
+  font-weight: 550;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary>span {
+  font-size: 25px;
+  font-weight: 400;
+  color: var(--red);
+  line-height: 1;
+  transition: transform .2s;
+}
+
+.faq-list details[open] summary>span {
+  transform: rotate(45deg);
+}
+
+.faq-list details>p {
+  font-size: 14px;
+  line-height: 1.9;
+  padding: 0 36px 23px 0;
+}
+
+@media(max-width:991px) {
+  .faq-section {
+    gap: 40px;
+    grid-template-columns: 1fr 1.5fr;
+  }
+
+  .faq-section h2 {
+    font-size: 41px;
+  }
+
+  .faq-list summary {
+    font-size: 14px;
+    padding-block: 20px;
+  }
+}
+
+@media(max-width:639px) {
+  .faq-section {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .faq-section .eyebrow {
+    font-size: 10px;
+  }
+
+  .faq-section h2 {
+    font-size: 39px;
+  }
+
+  .faq-section h2 br {
+    display: none;
+  }
+
+  .faq-flower {
+    display: none;
+  }
+
+  .faq-list summary {
+    font-size: 14px;
+    line-height: 1.6;
+    padding-block: 19px;
+  }
+
+  .faq-list details>p {
+    font-size: 14px;
+    padding-right: 20px;
+  }
+}
+
+.faq-list details > p {
+  font-size: 16px;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "dubodar-storefront",
+  "version": "1.0.0",
+  "description": "Дубодар — адаптивная витрина для интеграции в Laravel",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

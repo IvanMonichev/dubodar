@@ -1,0 +1,210 @@
+/* Подвал страницы.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.footer-divider {
+  height: 18px;
+}
+
+.site-footer {
+  background: #eae9dd;
+}
+
+.footer-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding-block: 45px;
+}
+
+.footer-main .brand-type {
+  font-size: 30px;
+}
+
+.footer-main .brand-mark {
+  width: 43px;
+}
+
+.footer-main>p {
+  font-family: var(--serif);
+  font-size: 25px;
+  line-height: 1.25;
+  color: #606c56;
+}
+
+.footer-main nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+}
+
+.footer-main nav a:hover {
+  color: var(--red);
+}
+
+.footer-contact {
+  text-align: left;
+  font-size: 12px;
+  color: var(--muted);
+  padding: 0;
+}
+
+.footer-contact>span {
+  display: block;
+  color: var(--red);
+  font-family: var(--serif);
+  font-size: 26px;
+  line-height: 1.4;
+  margin-top: 4px;
+}
+
+.footer-contact>span>span {
+  font-size: 22px;
+  margin-left: 5px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+  border-top: 1px solid #d1d6c4;
+  padding-block: 18px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.footer-bottom p {
+  font-size: 11px;
+  max-width: 580px;
+  text-align: center;
+}
+
+.footer-bottom>span {
+  white-space: nowrap;
+}
+
+.footer-bottom>span>span {
+  color: var(--red);
+  font-size: 17px;
+  margin-left: 5px;
+}
+
+@media(max-width:1199px) {
+  .footer-main>p {
+    font-size: 23px;
+  }
+
+  .footer-main {
+    gap: 25px;
+  }
+
+  .footer-main .brand-type {
+    font-size: 27px;
+  }
+
+  .footer-contact>span {
+    font-size: 24px;
+  }
+}
+
+@media(max-width:991px) {
+  .footer-main {
+    flex-wrap: wrap;
+    gap: 25px 35px;
+  }
+
+  .footer-main>.brand {
+    width: calc(50% - 20px);
+  }
+
+  .footer-main>p {
+    width: calc(50% - 20px);
+    font-size: 27px;
+  }
+
+  .footer-main nav {
+    width: calc(50% - 20px);
+    flex-direction: row;
+    gap: 19px;
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+
+  .footer-bottom {
+    flex-wrap: wrap;
+    row-gap: 9px;
+  }
+
+  .footer-bottom>p {
+    order: 3;
+    max-width: none;
+    width: 100%;
+    text-align: left;
+  }
+
+  .footer-bottom>span:last-child {
+    margin-left: auto;
+  }
+}
+
+@media(max-width:639px) {
+  .footer-main {
+    padding-block: 33px;
+    gap: 27px 18px;
+  }
+
+  .footer-main>.brand {
+    width: 100%;
+  }
+
+  .footer-main .brand-type {
+    font-size: 30px;
+  }
+
+  .footer-main>p {
+    width: 100%;
+    font-size: 29px;
+  }
+
+  .footer-main nav {
+    width: 100%;
+    font-size: 14px;
+    gap: 23px;
+    flex-wrap: wrap;
+  }
+
+  .footer-contact {
+    margin-top: 2px;
+    font-size: 12px;
+  }
+
+  .footer-contact>span {
+    font-size: 27px;
+  }
+
+  .footer-bottom {
+    font-size: 11px;
+    padding-block: 16px;
+    gap: 10px;
+  }
+
+  .footer-bottom>p {
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
+  .footer-divider {
+    height: 15px;
+  }
+}
+
+.footer-main nav {
+  font-size: 14px;
+}
+
+.footer-bottom, .footer-bottom p {
+  font-size: 12px;
+}

@@ -1,0 +1,187 @@
+/* Рассказ о мастерской.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.workshop {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+  padding-block: 100px;
+}
+
+.workshop-visual {
+  position: relative;
+}
+
+.workshop-visual::before {
+  content: "";
+  position: absolute;
+  inset: 15px -15px -15px 15px;
+  border: 1px solid #acb09b;
+  z-index: -1;
+}
+
+.workshop-visual>img {
+  aspect-ratio: 1.13;
+  object-fit: cover;
+  object-position: 70% 80%;
+  width: 100%;
+  filter: brightness(.9);
+}
+
+.workshop-tag {
+  position: absolute;
+  bottom: 21px;
+  left: 22px;
+  color: #eee9da;
+  font-size: 9px;
+  letter-spacing: 1.7px;
+  background: #263d31b3;
+  padding: 8px 12px;
+}
+
+.workshop-copy .eyebrow {
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 1.9px;
+  margin-bottom: 17px;
+}
+
+.workshop-copy h2 {
+  font-size: 51px;
+  line-height: 1.08;
+  margin-bottom: 23px;
+}
+
+.workshop-copy h2 em {
+  color: var(--red);
+}
+
+.workshop-copy>p {
+  font-size: 16px;
+  line-height: 1.9;
+  margin-top: 14px;
+}
+
+.workshop-signature {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 25px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.workshop-signature .icon {
+  width: 32px;
+  height: 32px;
+  color: #7e8564;
+}
+
+.workshop-signature strong {
+  font-weight: 600;
+}
+
+@media(max-width:1199px) {
+  .workshop {
+    gap: 65px;
+  }
+
+  .workshop-copy h2 {
+    font-size: 47px;
+  }
+
+  .workshop-copy>p {
+    font-size: 15px;
+  }
+}
+
+@media(max-width:991px) {
+  .workshop {
+    gap: 45px;
+  }
+
+  .workshop-copy h2 {
+    font-size: 42px;
+  }
+
+  .workshop-copy .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.4px;
+  }
+
+  .workshop-copy>p {
+    font-size: 14px;
+  }
+
+  .workshop-visual>img {
+    aspect-ratio: .8;
+  }
+
+  .workshop-tag {
+    font-size: 7px;
+    left: 14px;
+    bottom: 17px;
+    padding: 7px;
+  }
+
+  .workshop-signature {
+    margin-top: 18px;
+    padding-top: 17px;
+    font-size: 12px;
+  }
+}
+
+@media(max-width:639px) {
+  .workshop {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .workshop-visual {
+    margin-right: 10px;
+  }
+
+  .workshop-visual::before {
+    inset: 10px -10px -10px 10px;
+  }
+
+  .workshop-visual>img {
+    aspect-ratio: 1.3;
+    object-position: center 70%;
+  }
+
+  .workshop-tag {
+    font-size: 8px;
+    left: 15px;
+    bottom: 15px;
+    letter-spacing: 1px;
+  }
+
+  .workshop-copy h2 {
+    font-size: 45px;
+    margin-bottom: 21px;
+  }
+
+  .workshop-copy .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .workshop-copy>p {
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  .workshop-signature {
+    font-size: 14px;
+    margin-top: 23px;
+  }
+}
+
+.workshop-copy > p {
+  font-size: 16px;
+}

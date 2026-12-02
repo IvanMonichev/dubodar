@@ -1,0 +1,45 @@
+/* Уведомления и их анимация.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  z-index: 130;
+  max-width: calc(100% - 32px);
+  background: var(--green);
+  color: var(--paper);
+  border: 1px solid #687861;
+  padding: 14px 23px;
+  box-shadow: 0 8px 30px #1d2c2526;
+  border-radius: 3px;
+  font-size: 14px;
+  text-align: center;
+  animation: toast-in .2s ease-out;
+}
+
+.toast.is-error {
+  background: var(--red);
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@media(max-width:639px) {
+  .toast {
+    bottom: 18px;
+    font-size: 13px;
+    padding: 12px 17px;
+  }
+}

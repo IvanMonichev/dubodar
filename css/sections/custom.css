@@ -1,0 +1,229 @@
+/* Приглашение к индивидуальному заказу.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.custom-section {
+  background: var(--green);
+  color: var(--paper);
+  position: relative;
+}
+
+.custom-section::before, .custom-section::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 0;
+  right: 0;
+  border-top: 1px dashed #f6f2e83a;
+}
+
+.custom-section::after {
+  top: auto;
+  bottom: 8px;
+}
+
+.custom-inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  min-height: 310px;
+  padding-block: 28px;
+}
+
+.custom-art {
+  width: 210px;
+  flex-shrink: 0;
+}
+
+.custom-art>svg {
+  width: 100%;
+  stroke: #d9cba4;
+  fill: none;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.custom-copy {
+  flex: 1;
+}
+
+.custom-copy .eyebrow {
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  color: #c7c7a9;
+  margin-bottom: 12px;
+}
+
+.custom-copy h2 {
+  font-size: 50px;
+  letter-spacing: -1.3px;
+}
+
+.custom-copy h2 em {
+  color: #dfc79c;
+}
+
+.custom-copy p {
+  color: #c4c9b9;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 14px;
+}
+
+.custom-inner>.button {
+  flex-shrink: 0;
+  font-size: 14px;
+  padding-inline: 24px;
+}
+
+@media(max-width:1199px) {
+  .custom-art {
+    width: 170px;
+  }
+
+  .custom-inner {
+    gap: 30px;
+    min-height: 290px;
+  }
+
+  .custom-copy h2 {
+    font-size: 44px;
+  }
+
+  .custom-copy p {
+    font-size: 13px;
+  }
+
+  .custom-copy .eyebrow {
+    font-size: 9px;
+  }
+
+  .custom-inner>.button {
+    padding-inline: 19px;
+    font-size: 13px;
+  }
+}
+
+@media(max-width:991px) {
+  .custom-art {
+    width: 150px;
+    align-self: flex-start;
+    margin-top: 12px;
+  }
+
+  .custom-inner {
+    gap: 23px;
+    flex-wrap: wrap;
+    padding-block: 32px;
+    position: relative;
+  }
+
+  .custom-copy h2 {
+    font-size: 43px;
+  }
+
+  .custom-copy .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .custom-copy p {
+    font-size: 14px;
+  }
+
+  .custom-inner>.button {
+    margin-left: 173px;
+    margin-top: -6px;
+    min-height: 47px;
+  }
+}
+
+@media(max-width:639px) {
+  .custom-inner {
+    padding-block: 37px;
+    gap: 17px;
+    display: grid;
+    grid-template-columns: 64px 1fr;
+  }
+
+  .custom-art {
+    width: 83px;
+    margin-left: -13px;
+    margin-top: 23px;
+  }
+
+  .custom-copy .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1px;
+    max-width: 250px;
+    line-height: 1.9;
+  }
+
+  .custom-copy h2 {
+    font-size: 39px;
+    letter-spacing: -1px;
+    line-height: 1;
+  }
+
+  .custom-copy h2 em {
+    white-space: nowrap;
+    display: block;
+    margin-top: 4px;
+  }
+
+  .custom-copy p {
+    font-size: 13px;
+    margin-top: 14px;
+    line-height: 1.85;
+  }
+
+  .custom-copy .desktop-break {
+    display: none;
+  }
+
+  .custom-inner>.button {
+    grid-column: 2;
+    margin: 3px 0 0;
+    justify-self: start;
+    font-size: 13px;
+    padding-inline: 19px;
+    min-height: 47px;
+  }
+}
+
+@media(max-width:359px) {
+  .custom-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-art {
+    display: none;
+  }
+
+  .custom-inner>.button {
+    grid-column: 1;
+  }
+
+  .custom-copy h2 em {
+    display: inline;
+  }
+}
+
+.custom-inner > .button {
+  font-size: 14px;
+}
+
+.custom-copy p {
+  font-size: 14px;
+}
+
+@media(min-width:360px) and (max-width:639px) {
+  .custom-inner {
+    grid-template-columns: 50px 1fr;
+  }
+
+  .custom-art {
+    width: 70px;
+  }
+}

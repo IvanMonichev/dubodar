@@ -1,0 +1,21 @@
+/* Дубодар — точка входа. Порядок подключений задаёт каскад.
+ * Общие настройки → компоненты → секции → диалоги.
+ * Адаптивные правила находятся рядом с соответствующим компонентом.
+ */
+
+@import "./base/fonts.css";
+@import "./base/tokens.css";
+@import "./base/global.css";
+@import "./components/common.css";
+@import "./components/header.css";
+@import "./components/product-card.css";
+@import "./sections/hero.css";
+@import "./sections/catalog.css";
+@import "./sections/custom.css";
+@import "./sections/workshop.css";
+@import "./sections/how-to-order.css";
+@import "./sections/faq.css";
+@import "./sections/footer.css";
+@import "./components/dialogs.css";
+@import "./components/order-form.css";
+@import "./components/toast.css";

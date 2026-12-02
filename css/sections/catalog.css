@@ -1,0 +1,277 @@
+/* Каталог, фильтры, сортировка и пустое состояние.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.catalog-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 27px;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.category-tab {
+  padding: 9px 17px;
+  font-size: 14px;
+  font-weight: 550;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  transition: background .2s;
+}
+
+.category-tab.active {
+  background: var(--green);
+  color: var(--paper);
+}
+
+.category-tab:not(.active):hover {
+  background: #e8e8db;
+}
+
+.category-tab>span {
+  font-size: 12px;
+  opacity: .7;
+  margin-left: 7px;
+}
+
+.sort-label {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.sort-label select {
+  appearance: none;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  padding: 10px 24px 10px 0;
+  font-size: 13px;
+  cursor: pointer;
+  width: 200px;
+}
+
+.sort-label .icon {
+  position: absolute;
+  right: 0;
+  top: 15px;
+  transform: rotate(90deg);
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 34px 24px;
+}
+
+.catalog-bottom {
+  margin-top: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+
+.catalog-bottom>p {
+  font-size: 13px;
+}
+
+.catalog-bottom>p>span {
+  font-size: 21px;
+  color: var(--red);
+  margin-right: 11px;
+}
+
+.catalog-bottom>.button {
+  font-size: 13px;
+  min-height: 45px;
+  padding: 10px 21px;
+}
+
+.catalog-bottom .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.filter-status {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 20px;
+  font-size: 14px;
+}
+
+.filter-status button {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.empty-state {
+  grid-column: 1/-1;
+  text-align: center;
+  padding: 65px 20px;
+  background: var(--paper-dark);
+}
+
+.empty-state .icon {
+  width: 44px;
+  height: 44px;
+  color: var(--red);
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  font-size: 34px;
+}
+
+.empty-state p {
+  font-size: 14px;
+  margin: 12px 0 22px;
+}
+
+.noscript-note {
+  padding: 30px;
+  border: 1px solid var(--line);
+}
+
+@media(max-width:1199px) {
+  .product-grid {
+    gap: 19px;
+  }
+
+  .catalog-toolbar {
+    gap: 12px;
+  }
+
+  .category-tab {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .sort-label select {
+    font-size: 12px;
+    width: 180px;
+  }
+}
+
+@media(max-width:991px) {
+  .catalog-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .category-tab {
+    font-size: 13px;
+    padding: 8px 13px;
+  }
+
+  .sort-label select {
+    width: 180px;
+    font-size: 12px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 35px 24px;
+  }
+}
+
+@media(max-width:639px) {
+  .catalog-toolbar {
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  .category-tabs {
+    gap: 3px;
+    margin-right: -20px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    scrollbar-width: thin;
+  }
+
+  .category-tab {
+    font-size: 13px;
+    white-space: nowrap;
+    padding: 9px 12px;
+    flex-shrink: 0;
+  }
+
+  .category-tab>span {
+    font-size: 11px;
+    margin-left: 5px;
+  }
+
+  .sort-label {
+    display: flex;
+    width: max-content;
+    margin-top: 10px;
+  }
+
+  .sort-label select {
+    font-size: 12px;
+    width: 195px;
+    padding-block: 6px;
+  }
+
+  .sort-label .icon {
+    top: 11px;
+    width: 12px;
+    height: 12px;
+  }
+
+  .product-grid {
+    gap: 28px 14px;
+  }
+
+  .catalog-bottom {
+    margin-top: 27px;
+    padding-top: 20px;
+    flex-direction: column;
+    gap: 17px;
+    align-items: center;
+  }
+
+  .catalog-bottom>p {
+    font-size: 11px;
+    text-align: center;
+  }
+
+  .catalog-bottom>p>span {
+    font-size: 17px;
+    margin-right: 6px;
+  }
+
+  .catalog-bottom>.button {
+    width: 100%;
+    min-height: 47px;
+    font-size: 13px;
+  }
+
+  .filter-status {
+    font-size: 13px;
+    align-items: center;
+  }
+
+  .empty-state {
+    padding: 40px 15px;
+  }
+
+  .empty-state h3 {
+    font-size: 30px;
+  }
+}
+
+.category-tab, .sort-label select, .catalog-bottom > .button {
+  font-size: 14px;
+}

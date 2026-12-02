@@ -1,0 +1,43 @@
+/* Локальные шрифты и начертания.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+@font-face {
+  font-family: 'Workshop Serif';
+  src: url('../../fonts/cmunrm.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Workshop Serif';
+  src: url('../../fonts/cmunbx.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Workshop Serif';
+  src: url('../../fonts/cmunti.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Workshop Sans';
+  src: url('../../fonts/GolosText-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400 550;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Workshop Sans';
+  src: url('../../fonts/GolosText-SemiBold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+}

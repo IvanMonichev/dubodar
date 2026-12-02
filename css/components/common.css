@@ -1,0 +1,174 @@
+/* Иконки, кнопки, ссылки, заголовки секций и орнаменты.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.icon {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 2.2px;
+  line-height: 1.7;
+}
+
+.button {
+  min-height: 52px;
+  padding: 13px 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.5;
+  transition: background .2s,transform .2s,box-shadow .2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-red {
+  background: var(--red);
+  color: var(--white);
+}
+
+.button-red:hover {
+  background: #913921;
+  box-shadow: 0 5px 15px #a646301c;
+}
+
+.button-outline {
+  border-color: #bfc3b5;
+}
+
+.button-outline:hover {
+  background: #eae9dc;
+}
+
+.button-cream {
+  background: var(--paper);
+  color: var(--green);
+}
+
+.button-cream:hover {
+  background: #fffaf0;
+}
+
+.text-link {
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #858f7b;
+}
+
+.text-link:hover {
+  color: var(--red);
+  border-color: var(--red);
+}
+
+.icon-button {
+  padding: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background .2s;
+  flex-shrink: 0;
+}
+
+.icon-button:hover {
+  background: #263d310c;
+}
+
+.folk-divider {
+  height: 19px;
+  opacity: .7;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='18' viewBox='0 0 72 18'%3E%3Cg fill='none' stroke='%23a64630' stroke-width='1'%3E%3Cpath d='m0 9 9-8 9 8-9 8ZM18 9h18l9-8 9 8-9 8-9-8M54 9h18M4 9l5-4 5 4-5 4ZM40 9l5-4 5 4-5 4ZM23 4l5 5-5 5m36-10 5 5-5 5'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 34px;
+}
+
+.section-heading .eyebrow {
+  color: var(--red);
+  margin-bottom: 12px;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.section-aside {
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 250px;
+  padding-bottom: 3px;
+}
+
+.section-flower {
+  width: 49px;
+  height: 49px;
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 1;
+}
+
+@media(max-width:991px) {
+  .section-heading h2 {
+    font-size: 45px;
+  }
+}
+
+@media(max-width:639px) {
+  .folk-divider {
+    height: 15px;
+    background-size: 60px 15px;
+  }
+
+  .section-heading {
+    margin-bottom: 25px;
+    gap: 15px;
+  }
+
+  .section-heading .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+  }
+
+  .section-heading h2 {
+    font-size: 39px;
+    letter-spacing: -1.2px;
+    max-width: 330px;
+  }
+
+  .section-aside {
+    display: none;
+  }
+
+  .section-flower {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+  }
+}

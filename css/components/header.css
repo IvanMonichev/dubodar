@@ -1,0 +1,317 @@
+/* Шапка, логотип, навигация и мобильное меню.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.announcement {
+  background: var(--green);
+  color: #e8e9dc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 8px 20px;
+  font-size: 11px;
+  letter-spacing: .6px;
+  min-height: 35px;
+}
+
+.announcement .icon {
+  width: 13px;
+  height: 13px;
+  stroke: #ceb68c;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  z-index: 10;
+}
+
+.header-inner {
+  height: 104px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 50px;
+  height: 61px;
+  stroke: var(--red);
+  fill: none;
+  stroke-width: 2.1;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.brand-type {
+  font-family: var(--serif);
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+}
+
+.brand-type small {
+  display: block;
+  font-family: var(--sans);
+  font-size: 7px;
+  font-weight: 650;
+  letter-spacing: 1.7px;
+  margin-top: 9px;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.desktop-nav a {
+  font-size: 14px;
+  font-weight: 550;
+  position: relative;
+  padding-block: 12px;
+}
+
+.desktop-nav a::after {
+  content: "";
+  position: absolute;
+  bottom: 6px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--red);
+  transition: width .2s;
+}
+
+.desktop-nav a:hover::after {
+  width: 100%;
+}
+
+.header-actions {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.favorites-toggle {
+  position: relative;
+}
+
+.favorite-count {
+  position: absolute;
+  right: 0;
+  top: 0;
+  min-width: 18px;
+  height: 18px;
+  font-size: 11px;
+  border-radius: 50%;
+  background: var(--red);
+  color: white;
+}
+
+.cart-toggle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 0;
+}
+
+.cart-count {
+  border: 1px solid #babfae;
+  border-radius: 50%;
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+}
+
+.menu-toggle, .mobile-nav {
+  display: none;
+}
+
+@media(max-width:1199px) {
+  .header-inner {
+    gap: 20px;
+    height: 94px;
+  }
+
+  .desktop-nav {
+    gap: 19px;
+  }
+
+  .desktop-nav a {
+    font-size: 13px;
+  }
+
+  .brand-type {
+    font-size: 29px;
+  }
+
+  .brand-mark {
+    width: 43px;
+  }
+
+  .brand-type small {
+    font-size: 6px;
+    letter-spacing: 1.4px;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .cart-label {
+    display: none;
+  }
+}
+
+@media(max-width:991px) {
+  .announcement {
+    font-size: 10px;
+    gap: 17px;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .header-inner {
+    height: 88px;
+  }
+
+  .header-actions {
+    gap: 18px;
+  }
+
+  .cart-label {
+    display: inline;
+  }
+
+  .mobile-nav:not([hidden]) {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: 18px 28px 25px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 14px 20px #263d310a;
+    gap: 4px;
+  }
+
+  .mobile-nav a, .mobile-nav button {
+    padding: 10px 0;
+    font-size: 15px;
+    text-align: left;
+  }
+}
+
+@media(max-width:639px) {
+  .announcement {
+    min-height: 32px;
+    padding: 6px 15px;
+    font-size: 10px;
+    letter-spacing: .3px;
+  }
+
+  .announcement>span:last-child, .announcement>.icon {
+    display: none;
+  }
+
+  .header-inner {
+    height: 80px;
+    gap: 12px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 37px;
+    height: 49px;
+  }
+
+  .brand-type {
+    font-size: 27px;
+    letter-spacing: 1.7px;
+  }
+
+  .brand-type small {
+    font-size: 5px;
+    letter-spacing: 1.1px;
+    margin-top: 7px;
+  }
+
+  .header-actions {
+    gap: 7px;
+  }
+
+  .header-actions .icon-button {
+    padding: 8px;
+  }
+
+  .header-actions .icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .favorites-toggle {
+    display: none;
+  }
+
+  .cart-toggle {
+    gap: 5px;
+  }
+
+  .cart-label {
+    display: none;
+  }
+
+  .cart-count {
+    width: 21px;
+    height: 21px;
+    font-size: 11px;
+  }
+}
+
+@media(max-width:359px) {
+  .brand-type {
+    font-size: 23px;
+  }
+
+  .brand-mark {
+    width: 32px;
+  }
+
+  .brand-type small {
+    font-size: 4px;
+  }
+
+  .header-actions {
+    gap: 2px;
+  }
+}
+
+.desktop-nav a, .cart-toggle {
+  font-size: 14px;
+}

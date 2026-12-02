@@ -1,0 +1,131 @@
+/* Этапы заказа.
+ * Адаптивные состояния находятся в этом же файле.
+ */
+
+.how-section {
+  padding: 72px 0 78px;
+  background: var(--paper-dark);
+  border-block: 1px solid #dfdfd2;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 38px;
+  margin-top: 45px;
+}
+
+.steps article {
+  position: relative;
+}
+
+.steps article:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 65px;
+  right: 0;
+  top: 25px;
+  border-top: 1px dashed #b5baa5;
+}
+
+.step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #bfc4b0;
+  width: 51px;
+  height: 51px;
+  border-radius: 50%;
+  color: var(--green);
+}
+
+.step-icon .icon {
+  width: 23px;
+  height: 23px;
+}
+
+.steps h3 {
+  font-size: 28px;
+  margin-top: 21px;
+  letter-spacing: -.5px;
+}
+
+.steps p {
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 11px;
+  max-width: 260px;
+}
+
+@media(max-width:991px) {
+  .steps {
+    gap: 23px;
+  }
+
+  .steps h3 {
+    font-size: 26px;
+  }
+
+  .steps p {
+    font-size: 13px;
+  }
+
+  .how-section {
+    padding-block: 60px;
+  }
+}
+
+@media(max-width:639px) {
+  .how-section {
+    padding-block: 45px;
+  }
+
+  .how-section .section-heading {
+    align-items: center;
+  }
+
+  .how-section h2 {
+    font-size: 39px;
+  }
+
+  .steps {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 22px;
+    margin-top: 30px;
+  }
+
+  .step-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .step-icon .icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .steps article:not(:last-child)::after {
+    left: 57px;
+    top: 22px;
+  }
+
+  .steps article:nth-child(even)::after {
+    display: none;
+  }
+
+  .steps h3 {
+    font-size: 27px;
+    margin-top: 15px;
+    letter-spacing: -.6px;
+  }
+
+  .steps p {
+    font-size: 13px;
+    margin-top: 9px;
+    line-height: 1.8;
+  }
+}
+
+.steps p {
+  font-size: 16px;
+}
